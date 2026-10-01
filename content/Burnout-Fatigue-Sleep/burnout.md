@@ -20,7 +20,7 @@ Fatigue and sleep disruption are some of the most recognizable challenges of air
 
 **Limitations:** The study only included female flight attendants from one international airline and relied on self-reported questionnaire data, which limits how broadly the results can be applied.
 
-[Learn More](https://pubmed.ncbi.nlm.nih.gov/36593541/)
+[Learn More](https://pubmed.ncbi.nlm.nih.gov/36593541/)  
 
 ---
 

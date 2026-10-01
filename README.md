@@ -86,3 +86,9 @@ The final collection is published online using Quartz so that the information ca
 ## Disclaimer
 
 This collection is intended for educational and informational purposes. It is not a substitute for professional medical or mental-health advice. Readers should consult a qualified professional for personal medical or mental-health concerns.
+
+### Ready to See the Research in Action?
+
+This curated collection is the research foundation for my CMPA 4301 synthesis project. I used these sources to create an audience-focused information product that brings the research together and explores the connections between occupational stress, fatigue, burnout, psychological health, trauma, and support in aviation.
+
+[**Explore the Synthesis Project →**](https://always-mia.github.io/4301-Synthesis-Product/)  

@@ -35,6 +35,12 @@ Examines psychological distress, mental health concerns, traumatic events, and t
 [**Support & Well-Being**](support) 
 Highlights peer support, employee assistance programs, critical incident response, coping strategies, and other resources designed to support aviation professionals.
 
+### Ready to See the Research in Action?
+
+This curated collection is the research foundation for my CMPA 4301 synthesis project. I used these sources to create an audience-focused information product that brings the research together and explores the connections between occupational stress, fatigue, burnout, psychological health, trauma, and support in aviation.
+
+[**Explore the Synthesis Project →**](https://always-mia.github.io/4301-Synthesis-Product/)  
+
 
 >**This collection is intended as an informational resource and is not a substitute for professional mental-health care.**
 
